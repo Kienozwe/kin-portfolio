@@ -79,7 +79,7 @@
       ["EMAIL", contact.email, (v) => "mailto:" + v, (v) => v],
       ["GITHUB", contact.github, safeUrl, () => "↗"],
       ["FACEBOOK", contact.facebook, safeUrl, () => "↗"],
-      ["LINKEDIN", contact.linkedin, safeUrl, () => "↗"]
+      ["INSTAGRAM", contact.instagram, safeUrl, () => "↗"]
     ];
     ul.innerHTML = rows.map(([label, value, toHref, toText]) => {
       const href = value ? toHref(value) : "";
