@@ -6,8 +6,8 @@
       "description": "A web-based asset management system for tracking institutional assets through QR code scanning, centralized data storage, and interactive campus mapping.",
       "tags": ["HTML", "CSS", "JavaScript", "PHP", "MySQL", "QR Code", "Leaflet.js"],
       "preview": "assets/images/project-01.svg",
-      "viewUrl": "",
-      "githubUrl": ""
+      "viewUrl": "kienozwe.github.io/pre-final/",
+      "githubUrl": "https://github.com/Kienozwe"
     },
     {
       "id": "02",
@@ -15,8 +15,8 @@
       "description": "A web-based attendance management system for students to register and monitor their attendance through school ID validation and an administrative dashboard.",
       "tags": ["HTML", "CSS", "JavaScript", "Supabase"],
       "preview": "assets/images/project-02.svg",
-      "viewUrl": "",
-      "githubUrl": ""
+      "viewUrl": "kino-cyberweather.vercel.app",
+      "githubUrl": "https://github.com/Kienozwe"
     },
     {
       "id": "03",
@@ -24,8 +24,8 @@
       "description": "A digital library management system for organizing books, managing library records, and providing accessible library services online.",
       "tags": ["JavaScript", "HTML", "CSS"],
       "preview": "assets/images/project-03.svg",
-      "viewUrl": "",
-      "githubUrl": ""
+      "viewUrl": "https://kienozwe.github.io/arcadia-library-system/",
+      "githubUrl": "https://github.com/Kienozwe"
     },
     {
       "id": "04",
@@ -33,8 +33,8 @@
       "description": "A web-based car rental platform for browsing available vehicles and managing vehicle rental services online.",
       "tags": ["Web Development", "HTML", "CSS", "JavaScript"],
       "preview": "assets/images/project-04.svg",
-      "viewUrl": "",
-      "githubUrl": ""
+      "viewUrl": "kienozwe.github.io/kino-veloce/",
+      "githubUrl": "https://github.com/Kienozwe"
     },
     {
       "id": "05",
@@ -43,7 +43,7 @@
       "tags": ["HTML", "CSS", "JavaScript", "Supabase"],
       "preview": "assets/images/project-05.svg",
       "viewUrl": "",
-      "githubUrl": ""
+      "githubUrl": "https://github.com/Kienozwe"
     },
     {
       "id": "06",
@@ -52,7 +52,7 @@
       "tags": ["React", "Web Development", "Supabase"],
       "preview": "assets/images/project-06.svg",
       "viewUrl": "",
-      "githubUrl": ""
+      "githubUrl": "https://github.com/Kienozwe"
     }
   ]
 }
