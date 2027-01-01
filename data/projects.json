@@ -1,0 +1,58 @@
+{
+  "projects": [
+    {
+      "id": "01",
+      "title": "HazardEyeIMO",
+      "description": "A web-based asset management system for tracking institutional assets through QR code scanning, centralized data storage, and interactive campus mapping.",
+      "tags": ["HTML", "CSS", "JavaScript", "PHP", "MySQL", "QR Code", "Leaflet.js"],
+      "preview": "assets/images/project-01.svg",
+      "viewUrl": "",
+      "githubUrl": ""
+    },
+    {
+      "id": "02",
+      "title": "CYBERWEATHER",
+      "description": "A web-based attendance management system for students to register and monitor their attendance through school ID validation and an administrative dashboard.",
+      "tags": ["HTML", "CSS", "JavaScript", "Supabase"],
+      "preview": "assets/images/project-02.svg",
+      "viewUrl": "",
+      "githubUrl": ""
+    },
+    {
+      "id": "03",
+      "title": "Arcadia Library",
+      "description": "A digital library management system for organizing books, managing library records, and providing accessible library services online.",
+      "tags": ["JavaScript", "HTML", "CSS"],
+      "preview": "assets/images/project-03.svg",
+      "viewUrl": "",
+      "githubUrl": ""
+    },
+    {
+      "id": "04",
+      "title": "Premium Car Rental",
+      "description": "A web-based car rental platform for browsing available vehicles and managing vehicle rental services online.",
+      "tags": ["Web Development", "HTML", "CSS", "JavaScript"],
+      "preview": "assets/images/project-04.svg",
+      "viewUrl": "",
+      "githubUrl": ""
+    },
+    {
+      "id": "05",
+      "title": "Coming Soon",
+      "description": "A web-based attendance system for students to register and manage intramurals attendance through school ID verification and institute-based organization.",
+      "tags": ["HTML", "CSS", "JavaScript", "Supabase"],
+      "preview": "assets/images/project-05.svg",
+      "viewUrl": "",
+      "githubUrl": ""
+    },
+    {
+      "id": "06",
+      "title": "Coming Soon",
+      "description": "A web-based scheduling system for patients to book and manage clinic appointments online.",
+      "tags": ["React", "Web Development", "Supabase"],
+      "preview": "assets/images/project-06.svg",
+      "viewUrl": "",
+      "githubUrl": ""
+    }
+  ]
+}

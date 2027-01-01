@@ -1,0 +1,46 @@
+{
+  "skills": [
+    {
+      "id": "01",
+      "label": "HARDWARE",
+      "title": "PC BUILDING",
+      "description": "Hands-on assembly and configuration of computer systems.",
+      "items": ["Custom PC Assembly", "Component Selection", "Cable Management", "PC Configuration"]
+    },
+    {
+      "id": "02",
+      "label": "DIAGNOSTICS",
+      "title": "HARDWARE TROUBLESHOOTING",
+      "description": "Identifying and resolving hardware and system faults.",
+      "items": ["Hardware Diagnostics", "Operating System Installation", "RAM / GPU / SSD Troubleshooting", "Computer Maintenance"]
+    },
+    {
+      "id": "03",
+      "label": "INFRASTRUCTURE",
+      "title": "NETWORKING",
+      "description": "Setting up and troubleshooting basic local networks.",
+      "items": ["Network Configuration", "Basic Network Troubleshooting", "IP Addressing", "LAN Setup"]
+    },
+    {
+      "id": "04",
+      "label": "FRONTEND + BACKEND",
+      "title": "WEB DEVELOPMENT",
+      "description": "Building responsive, functional web-based applications.",
+      "items": ["HTML", "CSS", "JavaScript", "PHP", "Responsive Web Design"]
+    },
+    {
+      "id": "05",
+      "label": "DATA",
+      "title": "DATABASE MANAGEMENT",
+      "description": "Designing and working with relational and cloud databases.",
+      "items": ["MySQL", "Supabase", "Database Design", "CRUD Operations"]
+    },
+    {
+      "id": "06",
+      "label": "WORKFLOW",
+      "title": "TOOLS & TECHNOLOGIES",
+      "description": "Everyday tools used to design, build, and ship projects.",
+      "items": ["Git & GitHub", "Visual Studio Code", "XAMPP", "Figma"]
+    }
+  ]
+}

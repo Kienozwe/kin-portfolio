@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kien S. Salalima — IT Student & Hardware Enthusiast</title>
+  <meta name="description" content="Portfolio of Kien S. Salalima — IT student, PC builder, hardware troubleshooter, networking enthusiast, and aspiring web developer.">
+  <meta name="theme-color" content="#080D18">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- NAVIGATION -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary">
+      <a href="#home" class="nav__logo" aria-label="KS // KIEN — home">KS <span>//</span> KIEN</a>
+
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#home" class="nav__link is-active">HOME</a></li>
+        <li><a href="#about" class="nav__link">ABOUT</a></li>
+        <li><a href="#skills" class="nav__link">SKILLS</a></li>
+        <li><a href="#projects" class="nav__link">PROJECTS</a></li>
+        <li><a href="#education" class="nav__link">EDUCATION</a></li>
+        <li><a href="#contact" class="nav__link">CONTACT</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+          <span class="theme-toggle__icon" aria-hidden="true"></span>
+        </button>
+        <a href="#contact" class="btn btn--sm btn--primary nav__hire" id="hireMe">HIRE ME ↗</a>
+        <button class="nav__burger" id="navBurger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero section" id="home" aria-labelledby="heroTitle">
+      <div class="hero__glow" aria-hidden="true">
+        <span class="glow glow--a"></span>
+        <span class="glow glow--b"></span>
+        <span class="glow glow--c"></span>
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <p class="label"><span class="label__dot"></span>HARDWARE ENTHUSIAST // WEB DEVELOPER</p>
+          <h1 class="hero__title" id="heroTitle">
+            <span class="hero__line">KI<em>EN</em> S.</span>
+            <span class="hero__line">SAL<em>ALI</em>MA</span>
+          </h1>
+          <p class="hero__subtitle">IT STUDENT | PC BUILDER | HARDWARE TROUBLESHOOTER | ASPIRING WEB DEVELOPER</p>
+          <p class="hero__intro">Passionate about technology, building reliable computer systems, solving hardware problems, and developing practical digital solutions. Combining hands-on technical experience with creativity and continuous learning.</p>
+          <div class="btn-row">
+            <a href="#projects" class="btn btn--primary">VIEW PROJECTS</a>
+            <a href="#contact" class="btn btn--ghost">CONTACT ME</a>
+            <a href="assets/Kien_S_Salalima_CV.pdf" download="Kien_S_Salalima_CV.pdf" class="btn btn--ghost js-cv-download">DOWNLOAD CV ↓</a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <figure class="frame frame--hero">
+            <span class="frame__tag frame__tag--tl">PANEL // 01</span>
+            <span class="frame__tag frame__tag--br">FIG. 01</span>
+            <img src="assets/images/portrait.png" alt="Portrait of Kien S. Salalima" width="600" height="750" fetchpriority="high">
+            <span class="corner corner--tl"></span><span class="corner corner--tr"></span>
+            <span class="corner corner--bl"></span><span class="corner corner--br"></span>
+          </figure>
+          <span class="float float--1" aria-hidden="true">+</span>
+          <span class="float float--2" aria-hidden="true">[ 01 ]</span>
+          <span class="float float--3" aria-hidden="true">技術</span>
+          <span class="float float--4" aria-hidden="true">+</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="aboutTitle">
+      <div class="container about">
+        <div class="about__visual reveal">
+          <figure class="frame frame--about">
+            <span class="frame__tag frame__tag--tl">PANEL // 02</span>
+            <span class="frame__tag frame__tag--br">FIG. 02</span>
+            <img src="assets/images/portrait.png" alt="Kien S. Salalima — portrait" width="600" height="750" loading="lazy">
+          </figure>
+        </div>
+
+        <div class="about__text reveal">
+          <p class="label">01 // BIOGRAPHY</p>
+          <h2 class="section-title" id="aboutTitle">HANDS-ON WITH HARDWARE.<br><span class="accent">CURIOUS ABOUT THE WEB.</span></h2>
+          <p class="about__bio" id="aboutBio">Hi, I'm Kien S. Salalima, an Information Technology student passionate about computer hardware, networking, troubleshooting, and web development. I enjoy building computer systems, diagnosing technical problems, exploring new technologies, and creating functional web-based applications. I continuously improve my technical skills through academic projects, hands-on experiences, and self-learning.</p>
+
+          <dl class="info-grid" id="infoGrid">
+            <div class="info-card"><dt>NAME</dt><dd>Kien S. Salalima</dd></div>
+            <div class="info-card"><dt>COURSE</dt><dd>Bachelor of Science in Information Technology</dd></div>
+            <div class="info-card"><dt>LOCATION</dt><dd>Philippines</dd></div>
+            <div class="info-card"><dt>PRIMARY INTEREST</dt><dd>Hardware &amp; Networking</dd></div>
+            <div class="info-card info-card--wide"><dt>SECONDARY INTEREST</dt><dd>Web Development &amp; Programming</dd></div>
+          </dl>
+
+          <div class="btn-row">
+            <a href="assets/Kien_S_Salalima_CV.pdf" download="Kien_S_Salalima_CV.pdf" class="btn btn--primary js-cv-download">DOWNLOAD CV ↓</a>
+            <a href="assets/Kien_S_Salalima_CV.pdf" target="_blank" rel="noopener" class="btn btn--ghost js-cv-view">VIEW CV ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills" aria-labelledby="skillsTitle">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="label">02 // SKILLS</p>
+          <h2 class="section-title" id="skillsTitle">HARDWARE &amp; SOFTWARE <span class="accent">CAPABILITIES</span></h2>
+        </header>
+        <div class="skills-grid" id="skillsGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects" aria-labelledby="projectsTitle">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="label">03 // WORK</p>
+          <h2 class="section-title" id="projectsTitle">PROJECTS &amp; <span class="accent">BUILDS</span></h2>
+        </header>
+        <div class="projects-grid" id="projectsGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education" aria-labelledby="eduTitle">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="label">04 // EDUCATION</p>
+          <h2 class="section-title" id="eduTitle">ACADEMIC <span class="accent">TIMELINE</span></h2>
+        </header>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact" aria-labelledby="contactTitle">
+      <div class="container contact">
+        <div class="contact__text reveal">
+          <p class="label">05 // CONTACT</p>
+          <h2 class="contact__title" id="contactTitle">LET'S <span class="accent">TALK.</span></h2>
+          <p class="contact__desc">Have a project, technical concern, or collaboration in mind? Feel free to reach out. I'm always open to learning, sharing ideas, and exploring opportunities.</p>
+          <ul class="contact__links" id="contactLinks"></ul>
+          <a href="assets/Kien_S_Salalima_CV.pdf" download="Kien_S_Salalima_CV.pdf" class="contact__cv js-cv-download">DOWNLOAD CV (PDF) ↓</a>
+        </div>
+
+        <form class="form reveal" id="contactForm" novalidate>
+          <div class="form__status" id="formStatus" role="status" aria-live="polite"></div>
+
+          <div class="field">
+            <label for="name">YOUR NAME</label>
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="80">
+            <small class="field__error" data-for="name"></small>
+          </div>
+          <div class="field">
+            <label for="email">YOUR EMAIL</label>
+            <input id="email" name="email" type="email" autocomplete="email" required maxlength="120">
+            <small class="field__error" data-for="email"></small>
+          </div>
+          <div class="field">
+            <label for="subject">SUBJECT</label>
+            <input id="subject" name="subject" type="text" required minlength="3" maxlength="120">
+            <small class="field__error" data-for="subject"></small>
+          </div>
+          <div class="field">
+            <label for="message">MESSAGE</label>
+            <textarea id="message" name="message" rows="5" required minlength="10" maxlength="2000"></textarea>
+            <small class="field__error" data-for="message"></small>
+          </div>
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+          <button type="submit" class="btn btn--primary btn--block" id="formSubmit">SEND MESSAGE</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__brand">KS // KIEN S. SALALIMA</p>
+      <p class="footer__copy">© 2026 KIEN S. SALALIMA</p>
+      <p class="footer__tag">BUILT WITH PRECISION &amp; PASSION.</p>
+      <a href="#top" class="footer__top">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/vendor/jspdf.umd.min.js"></script>
+  <script src="js/cv-builder.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/cv.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

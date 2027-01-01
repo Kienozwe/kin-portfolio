@@ -1,0 +1,33 @@
+{
+  "education": [
+    {
+      "id": "01",
+      "stage": "ELEMENTARY EDUCATION",
+      "school": "Linabu Integrated School",
+      "location": "Linabu, Balingasag, Misamis Oriental",
+      "level": "Grade 1 – Grade 6"
+    },
+    {
+      "id": "02",
+      "stage": "JUNIOR HIGH SCHOOL",
+      "school": "San Juan National High School",
+      "location": "San Juan, Balingasag, Misamis Oriental",
+      "level": "Grade 7 – Grade 10"
+    },
+    {
+      "id": "03",
+      "stage": "SENIOR HIGH SCHOOL",
+      "school": "Manolo Fortich National High School",
+      "location": "Manolo Fortich, Bukidnon",
+      "level": "Grade 11 – Grade 12",
+      "status": "Graduated"
+    },
+    {
+      "id": "04",
+      "stage": "COLLEGE EDUCATION",
+      "school": "Northern Bukidnon State College (NBSC)",
+      "program": "Bachelor of Science in Information Technology (BSIT)",
+      "level": "College"
+    }
+  ]
+}

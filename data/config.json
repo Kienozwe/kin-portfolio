@@ -1,0 +1,23 @@
+{
+  "owner": {
+    "fullName": "Kien S. Salalima",
+    "shortName": "KIEN",
+    "course": "Bachelor of Science in Information Technology",
+    "location": "Philippines"
+  },
+  "contact": {
+    "email": "kenkensonsona9@gmail.com",
+    "github": "https://github.com/Kienozwe",
+    "facebook": "https://www.facebook.com/kien.sonsona.2025",
+    "linkedin": ""
+  },
+  "form": {
+    "provider": "formsubmit",
+    "endpoint": "https://formsubmit.co/ajax/kenkensonsona9@gmail.com"
+  },
+  "cv": {
+    "path": "assets/Kien_S_Salalima_CV.pdf",
+    "downloadName": "Kien_S_Salalima_CV.pdf"
+  },
+  "hireMeTarget": "#contact"
+}

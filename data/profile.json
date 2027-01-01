@@ -1,0 +1,23 @@
+{
+  "name": "Kien S. Salalima",
+  "course": "Bachelor of Science in Information Technology",
+  "location": "Philippines",
+  "primaryInterest": "Hardware & Networking",
+  "secondaryInterest": "Web Development & Programming",
+  "bio": "Hi, I'm Kien S. Salalima, an Information Technology student passionate about computer hardware, networking, troubleshooting, and web development. I enjoy building computer systems, diagnosing technical problems, exploring new technologies, and creating functional web-based applications. I continuously improve my technical skills through academic projects, hands-on experiences, and self-learning.",
+  "cv": {
+    "title": "HARDWARE ENTHUSIAST & WEB DEVELOPER",
+    "photo": "assets/images/cv-photo.png",
+    "contact": {
+      "address": "8703, Tankulan, Manolo Fortich, Bukidnon",
+      "phone": "09670167977",
+      "email": "kenkensonsona9@gmail.com"
+    },
+    "personalDetails": [
+      "Date of Birth: October 3, 2004",
+      "Place of Birth: Linabu, Balingasag, Misamis Oriental",
+      "Gender: Female",
+      "Nationality: Filipino"
+    ]
+  }
+}
