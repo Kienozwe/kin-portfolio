@@ -6,7 +6,7 @@
       "description": "A web-based asset management system for tracking institutional assets through QR code scanning, centralized data storage, and interactive campus mapping.",
       "tags": ["HTML", "CSS", "JavaScript", "PHP", "MySQL", "QR Code", "Leaflet.js"],
       "preview": "assets/images/project-01.svg",
-      "viewUrl": "kienozwe.github.io/pre-final/",
+      "viewUrl": "https://kienozwe.github.io/pre-final/",
       "githubUrl": "https://github.com/Kienozwe"
     },
     {
@@ -15,7 +15,7 @@
       "description": "A web-based attendance management system for students to register and monitor their attendance through school ID validation and an administrative dashboard.",
       "tags": ["HTML", "CSS", "JavaScript", "Supabase"],
       "preview": "assets/images/project-02.svg",
-      "viewUrl": "kino-cyberweather.vercel.app",
+      "viewUrl": "https://kino-cyberweather.vercel.app",
       "githubUrl": "https://github.com/Kienozwe"
     },
     {
@@ -33,7 +33,7 @@
       "description": "A web-based car rental platform for browsing available vehicles and managing vehicle rental services online.",
       "tags": ["Web Development", "HTML", "CSS", "JavaScript"],
       "preview": "assets/images/project-04.svg",
-      "viewUrl": "kienozwe.github.io/kino-veloce/",
+      "viewUrl": "https://kienozwe.github.io/kino-veloce/",
       "githubUrl": "https://github.com/Kienozwe"
     },
     {
